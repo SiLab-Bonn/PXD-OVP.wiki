@@ -24,6 +24,8 @@ The necessary steps and settings for the two possible simulations are described 
 
 **2. Right-click on "Simulate Post-Fit Model" -> Process Properties**
 
+**Important**: The "Waveform Database Filename" has to be set (`ftop144_prod_F_tb_isim_fit.wdb`)
+
 <img src="https://github.com/SiLab-Bonn/PXD-OVP/assets/18530892/f1114146-fb6e-4b88-a172-0467cb62f6a4" width="750" height="450">
 
 <img src="https://github.com/SiLab-Bonn/PXD-OVP/assets/18530892/ea3365d8-48c0-4d19-a02a-ddbdef91bd1d" width="750" height="450">
