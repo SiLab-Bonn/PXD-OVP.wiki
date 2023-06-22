@@ -14,7 +14,7 @@ First, the synthesis options have to be adjusted (***right click on "Synthesize 
 
 Second, the settings for the fitting have to be adjusted (***right click on "Fit" -> "Process Properties"***).
 
-<img src="https://github.com/SiLab-Bonn/PXD-OVP/assets/18530892/0320f3bf-c17c-4480-bc7c-67efe65b2360" width="650" height="479">
+<img src="https://github.com/SiLab-Bonn/PXD-OVP/assets/18530892/15704699-01c7-4607-9a9d-62f9109f0388" width="650" height="479">
 
 The process should now be started by double-clicking on "Generate Programming File".
 Finally, a `.jed` file is created which is used to configure the CPLD.
