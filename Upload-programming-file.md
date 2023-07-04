@@ -2,7 +2,7 @@
 
 The CPLDs on the OVP-board can be configured by using ***ISE iMPACT*** and a [JTAG adapter](https://digilent.com/shop/xup-usb-jtag-programming-cable/).
 
-1. Install ```fxload``` and ```libusb-dev```
+1. Install [ISE 14.7 Lab Tools ](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/archive-ise.html) + ```fxload``` and ```libusb-dev```
 ```bash
 sudo apt-get install fxload libusb-dev
 ```
