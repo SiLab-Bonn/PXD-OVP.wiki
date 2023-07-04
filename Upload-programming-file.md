@@ -13,6 +13,10 @@ sudo apt-get install fxload libusb-dev
 export LD_PRELOAD=/path/to/your/file/usb-driver/libusb-driver.so 
 ```
 4. Start ***iMPACT***
+```bash
+source /mnt/Data/Data/Xilinx/14.7/ISE_DS/settings64.sh
+impact
+```
 
 5. Double-click on "Boundary Scan" and then right click and "Initialize Chain"
 
