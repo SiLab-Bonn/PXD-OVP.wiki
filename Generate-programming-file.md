@@ -25,7 +25,9 @@ The original project can be found in the [link](https://opencores.org/projects/i
 
 The settings for the fitting have to be adjusted (***right click on "Fit" -> "Process Properties"***).
 
-<img src="https://github.com/SiLab-Bonn/PXD-OVP/assets/18530892/0e9f769e-1dd9-446c-9cdb-89015f62ef03" width="650" height="479">
+<img src="https://github.com/SiLab-Bonn/PXD-OVP/assets/18530892/ac0d16ca-776f-4b12-ac9f-cce9343e3461" width="650" height="479">
+
+**Important: Default Powerup Value of Registers has to be set to High**
 
 The process should now be started by double-clicking on "Generate Programming File".
 Finally, a `.jed` file is created which is used to configure the CPLD.
